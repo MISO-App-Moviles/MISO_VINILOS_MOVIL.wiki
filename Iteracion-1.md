@@ -1,13 +1,13 @@
-### (i) Estrategia de pruebas
+### I - Estrategia de pruebas
 
 --- 
-### (ii) Artefactos de pruebas
+### II - Artefactos de pruebas
 
 --- 
-### (iii) Enlace a repositorios
+### III - Enlace a repositorios
 
 ---
-### (iv) Archivo APK
+### IV - Archivo APK
 
 ---
-### (v) Diseño/arquitectura
+### V - Diseño/arquitectura
