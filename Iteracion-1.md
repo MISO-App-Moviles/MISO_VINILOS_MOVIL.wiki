@@ -1,13 +1,10 @@
-### I - Estrategia de pruebas
-
---- 
-### II - Artefactos de pruebas
-
---- 
-### III - Enlace a repositorios
+### Historias de usuario
 
 ---
-### IV - Archivo APK
+### Enlaces repositorios
 
 ---
-### V - Diseño/arquitectura
+### Apk instalación
+
+---
+### Retrospectiva
