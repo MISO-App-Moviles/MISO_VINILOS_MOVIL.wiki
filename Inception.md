@@ -5,6 +5,7 @@
 
 ### Planeación
 > Estimación de esfuerzo
+#### Iteración 0 - Inception
 #### Iteración 1
 #### Iteración 2
 #### Iteración 3
