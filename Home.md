@@ -8,8 +8,6 @@ Sección | Descripción
 [Iteración 3](Iteracion-3)  | Constará de historias de usuario implementadas, una APK de instalación y una retrospectiva.
 
 
-[Iteracion-3](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/wiki/_new)
-
 ### Team
 
  Nombre         |  Correo                       
