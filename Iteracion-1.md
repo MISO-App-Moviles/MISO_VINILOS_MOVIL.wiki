@@ -9,5 +9,11 @@
 ---
 ### Apk instalación
 
+
+---
+### Seguimiento y control
+> Pegar evidencia de las reuniones (Video, acta o bitacora)
+
+
 ---
 ### Retrospectiva
