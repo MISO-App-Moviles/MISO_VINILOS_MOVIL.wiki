@@ -22,7 +22,7 @@
 ---
 
 ### Diseño de UX/UI
-> [Prototipo](https://marvelapp.com/prototype/307h88h6) de las HU a desarrollar 
+> - [Prototipo de las HU a desarrollar](https://marvelapp.com/prototype/307h88h6) 
 
 
 ---
