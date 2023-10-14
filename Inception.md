@@ -27,8 +27,8 @@
 
 ---
 ### Seguimiento y control
-> Pegar evidencia de las reuniones (Video, acta o bitacora)
-
+> - [Bitacora 10/10/2023](https://uniandes-my.sharepoint.com/:w:/g/personal/f_orozcob_uniandes_edu_co/ERtayEtfDQxLjwEbRcQ_as0BiNiHUwg5b1qhhJm0B8cgIw?e=I6RWpJ)
+> - Bitacora 16/10/2023
 
 ---
 
