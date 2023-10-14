@@ -17,4 +17,22 @@ Sección | Descripción
  Fabián Orozco | f.orozcob@uniandes.edu.co 
  Ricardo Vivas | j.vivast@uniandes.edu.co 
 
+### Reuniones
+|Descripción |Acuerdo |
+|:----|:----|
+|Frecuencia de las reuniones |Tres |
+|Días |Lunes, Martes y Jueves |
+|Hora |7 pm |
+|Lugar |Slack (meet) |
+|Asegurara cumplimiento tareas |Tablero github |
+
+### Acuerdos
+|No |Acuerdo |
+|:----|:----|
+|1 |Llegar temprano a las reuniones |
+|2 |Haber revisado el material individual de la semana antes de cada reunión |
+|3 |Mantener un ambiente colaborativo y de respeto en todo momento |
+|4 |Avisar con un día de anticipación en caso de necesitar reprogramar una reunión |
+|5 |Ser conscientes y revisar a detalle cada pull request |
+
 
