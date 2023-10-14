@@ -13,7 +13,7 @@
 ---
 
 ### Diseño de UX/UI
-> Diseño mockups de las historias de usuario
+> [Prototipo](https://marvelapp.com/prototype/307h88h6) de las HU a desarrollar 
 
 
 ---
