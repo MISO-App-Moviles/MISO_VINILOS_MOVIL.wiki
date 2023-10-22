@@ -14,7 +14,7 @@
 ---
 
 ### Planeación
-> [Estimación de esfuerzo](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EbBGSgvppHNAgY1zDw0M74sBF6Qs0b7sWsXLsmS8Y7Amlg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=vvlgzD)
+> - [Estimación de esfuerzo](https://uniandes-my.sharepoint.com/:v:/g/personal/f_orozcob_uniandes_edu_co/EbBGSgvppHNAgY1zDw0M74sBF6Qs0b7sWsXLsmS8Y7Amlg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=vvlgzD)
 
 ---
 
