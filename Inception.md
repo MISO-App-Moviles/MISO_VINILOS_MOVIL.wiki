@@ -27,6 +27,6 @@
 ---
 ### Seguimiento y control
 > - [Bitacora 10/10/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EaR6Ig_JbARMgKXGJeoXkB4B7ybygWw2dwHfCxLFCX7MKA?e=EidhPy)
-> - [Bitacora 16/10/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EatXel0MHqFJoGX0EBrJ2mcBDRBbt9s4QNsjfXdy4IJEvA?e=lKqIJp)
+> - [Bitacora 16/10/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/ERbg12ow_9JPs1GY6ghdI6MBiQwXYluZugVGjNUYHD_lVg?e=yJ5XvW)
 
 ---
