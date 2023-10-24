@@ -9,7 +9,7 @@
 ### Vista funcional 
 - Modelo componente-conector 
 
-![class-vinilos](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/fdef8895-80ad-4d1d-b57f-df0fc3eb8f1c)
+![class-vinilos](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/722ddcbe-ecc0-4077-bb6e-40873adcd347)
 
 ### Vista de información 
 - Modelo de clases 
