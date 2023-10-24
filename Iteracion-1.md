@@ -4,6 +4,10 @@
 - Artefactos de pruebas
 
 ---
+### Flujo de trabajo
+- [GitFlow](flujo-trabajo)
+
+---
 ### Enlaces repositorios
 
 ---
