@@ -2,20 +2,10 @@
 
 A continuaciónn se referencia el flujo de trabajo que se trabajara para el curso.
 
-### Repositorios
----
-
-|Nombre   | Ubicación | Proposito   |
-|---|---|---|
-| MISO BACK  | [Url código Backend]() | Encontramos el proyecto backend cuyo código se encuentra en ...  |
-| MISO_VINILOS_MOVIL  | [Url código Frontend](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL) | Encontramos el proyecto movil cuyo código se encuentra en kotling  |
-
   
 ### Ramas
 ---
   
-
-
 Nombre de la Rama | Propósito
 -- | --
 main | Contiene el código en producción. Es la versión más estable y probada.
