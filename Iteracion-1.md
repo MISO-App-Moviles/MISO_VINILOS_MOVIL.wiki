@@ -11,9 +11,11 @@
 
 
 ---
+### Diseño arquitectonico
+- [Arquitectura](ite-1-arquitectura)
 
-- Diseño arquitectonico
-- Estrategia de pruebas
+---
+### Estrategia de pruebas
 - Artefactos de pruebas
 
 ---
