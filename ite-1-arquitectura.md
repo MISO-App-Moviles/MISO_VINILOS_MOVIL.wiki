@@ -1,11 +1,10 @@
 ## Estrategia de arquitectura
 
 ### Vista de contexto
-- Modelo de contexto: El diagrama de contexto presentado ofrece una representación visual clara de las interacciones fundamentales entre el sistema a desarrollar llamado recetario y los dos tipos de usuarios: el administrador y el chef, por otra parte vemos los diferentes restaurantes que hacen parte de la cadena de restaurantes que seran administrados
-![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo18/assets/54864717/a67346ad-d75e-462c-a030-1d0b3c87650b)
+- Modelo de contexto: El diagrama de contexto presentado ofrece una representación visual clara de las interacciones fundamentales entre el sistema a desarrollar llamado vinilos y el tipo de usuario que tendremos en la iteración 1: el visitante.
 
-- Diagrama de flujo de interfaces
-![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo18/assets/124009412/b102086e-077f-4a2d-91bd-98599b26c2de)
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/6a767f6d-8542-472c-96a4-0bdf1eed05a1)
+
 
 ### Vista funcional 
 - Modelo componente-conector 
