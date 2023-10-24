@@ -1,7 +1,5 @@
 ## Estrategia de arquitectura
 
-## Planificación 
-
 ### Vista de contexto
 - Modelo de contexto: El diagrama de contexto presentado ofrece una representación visual clara de las interacciones fundamentales entre el sistema a desarrollar llamado recetario y los dos tipos de usuarios: el administrador y el chef, por otra parte vemos los diferentes restaurantes que hacen parte de la cadena de restaurantes que seran administrados
 ![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo18/assets/54864717/a67346ad-d75e-462c-a030-1d0b3c87650b)
