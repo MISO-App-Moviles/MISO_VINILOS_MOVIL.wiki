@@ -33,9 +33,13 @@
 
 
 ---
+---
 ### Seguimiento y control
-> Pegar evidencia de las reuniones (Video, acta o bitacora)
+> - [Bitacora 23/10/2023]()
+> - [Bitacora 30/10/2023]()
+
 
 
 ---
 ### Retrospectiva
+
