@@ -23,6 +23,9 @@
 > - [Prototipo de las HU a desarrollar](https://marvelapp.com/prototype/307h88h6) 
 > - [Diagrama de navegación](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/110aee68-a210-4469-9f21-3471f4306701) 
 
+--- 
+### Retrospectiva
+![Captura de Pantalla 2023-10-26 a la(s) 7 27 00 p m](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/cffd1cc6-fe2a-443c-9acc-afa56840a9ae)
 
 ---
 ### Seguimiento y control
