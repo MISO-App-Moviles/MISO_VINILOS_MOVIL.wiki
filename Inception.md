@@ -24,9 +24,8 @@
 > - [Diagrama de navegación](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/110aee68-a210-4469-9f21-3471f4306701) 
 
 --- 
-### Retros
+### Retrospectiva
 ![Captura de Pantalla 2023-10-26 a la(s) 7 31 12 p m](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/205f9733-1ba4-4405-8f7b-47dfdef06baf)
-pectiva
 
 
 ---
