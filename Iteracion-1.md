@@ -23,7 +23,7 @@
 
 |Nombre   | Ubicación | Proposito   |
 |---|---|---|
-| MISO BACK  | [Url código Backend]() | Encontramos el proyecto backend cuyo código se encuentra en ...  |
+| MISO BACK  | [Url código Backend](https://github.com/MISO-App-Moviles/BACKEND) | Encontramos el proyecto backend cuyo código se encuentra en ...  |
 | MISO_VINILOS_MOVIL  | [Url código Frontend](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL) | Encontramos el proyecto movil cuyo código se encuentra en kotling  |
 
 
