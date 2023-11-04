@@ -17,7 +17,8 @@
 
 
 ### Vista de despliegue 
-- M
+- Modelo de despliegue
+
 ![Untitled](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124003160/dff620a7-595a-4b8b-b1be-962c539b3fd7)
 odelo de despliegue 
 
