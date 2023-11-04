@@ -17,7 +17,7 @@
 ---
 ### Estrategia de pruebas
 - [Artefactos de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/Ec4fQhLViOtBvZ-DmTAWVSYBQ0BUi3TfwlBWm0_bHCAh7g?e=SoZozC)
-
+- [Resultado pruebas manuales](https://uniandes-my.sharepoint.com/:x:/g/personal/af_martinezc1_uniandes_edu_co/EaCBT-J7cQRPnKCuM1HnmDUB_bgs4jgbhQ4OaFWJYZx13w?e=J5ewWv)
 ---
 ### Enlaces repositorios
 
