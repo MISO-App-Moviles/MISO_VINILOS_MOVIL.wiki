@@ -30,7 +30,7 @@
 
 ---
 ### Apk instalación
-[vynils.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/af_martinezc1_uniandes_edu_co/ER8k_SujgVdHmKgfsuZvhmABnR7gtKu2Pe_SA3ZaIqAFpQ?e=M0F7hU)
+[vynils.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/af_martinezc1_uniandes_edu_co/EVmqgp1EPQ5LgdGXg6o1PxEBJTZWxRzMgB0B41k8vQIebA?e=vgpgtd)
 
 ---
 ---
