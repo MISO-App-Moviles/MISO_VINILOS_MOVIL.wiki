@@ -2,9 +2,9 @@
 
 |Id|Nombre|Resumen|Puntos de historia|
 |---|---|---|-----|
-| [HU01](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU01) |Consultar catálogo de álbumes|Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|3| Said 
-| [HU03](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU03) |Consultar el listado de artistas|Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|3|
-
+| [HU02](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU02) |Consultar la información detallada de un álbum|Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|5|
+| [HU04](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU04) |Consultar la información detallada de un artista|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|5|
+| [HU06](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU06) |Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|5| 
 
 ---
 ### Diseño arquitectonico
