@@ -20,6 +20,13 @@
 - [Resultado pruebas manuales]()
 
 ---
+### Técnicas para buen manejo de recursos
+- Micro-optimizaciones (Lint de Android)
+- Hilos/co-rutinas
+- Reducción de memoria
+- Perfilamiento de las historias de usuario
+
+---
 ### Apk instalación
 - [vynils.apk]()
 
