@@ -21,7 +21,7 @@
 
 ---
 ### Apk instalación
-[vynils.apk]()
+- [vynils.apk]()
 
 ---
 ### Seguimiento y control
