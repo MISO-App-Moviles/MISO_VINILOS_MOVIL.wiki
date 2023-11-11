@@ -8,7 +8,7 @@
 
 ---
 ### Diseño arquitectonico
-- [Arquitectura](ite-1-arquitectura)
+- [Arquitectura](ite-2-arquitectura)
 
 ---
 ### Estrategia de pruebas
