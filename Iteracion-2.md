@@ -8,7 +8,11 @@
 
 ---
 ### Burdownchart
-- burdown
+- [burdown](https://uniandes-my.sharepoint.com/:x:/g/personal/f_orozcob_uniandes_edu_co/ESD68AXyZ3ZDioUv7NUtdM4BZ9CjqhCeyqsPFrsyEEw5wQ?e=o4v1fU)
+
+
+
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/64b52f01-19bd-4dfd-b6bc-f4117bc0937f)
 
 ---
 ### Diseño arquitectonico
