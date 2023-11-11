@@ -18,21 +18,11 @@
 ### Estrategia de pruebas
 - [Estrategía de pruebas]()
 - [Resultado pruebas manuales]()
----
-### Enlaces repositorios
-
-|Nombre   | Ubicación | Proposito   |
-|---|---|---|
-| MISO BACK  | [Url código Backend](https://github.com/MISO-App-Moviles/BACKEND) | Encontramos el proyecto backend cuyo código se encuentra en ...  |
-| MISO_VINILOS_MOVIL  | [Url código Frontend](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL) | Encontramos el proyecto movil cuyo código se encuentra en kotling  |
-
-
 
 ---
 ### Apk instalación
 [vynils.apk]()
 
----
 ---
 ### Seguimiento y control
 > - [Bitacora 06/11/2023]()
