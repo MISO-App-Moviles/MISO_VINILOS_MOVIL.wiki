@@ -7,6 +7,10 @@
 | [HU06](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU06) |Consultar la información detallada de coleccionista|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|5| 
 
 ---
+### Burdownchart
+- burdown
+
+---
 ### Diseño arquitectonico
 - [Arquitectura](ite-2-arquitectura)
 
