@@ -39,8 +39,14 @@
 > - [Bitacora 23/10/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/ETsWGJFpF6tKkJzNEunbUeoBfOFSIlBw7IYALNucgJBT-w?e=lLlIKs)
 > - [Bitacora 30/10/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/Ecjl9q9NJiRCoe_CQjrqKkABZTtwHEUbUN_DVkwJKIDnBA?e=CsjNdb)
 
-
-
 ---
 ### Retrospectiva
+
+En la siguiente imagen se visualiza la retrospectiva elaborada con la estrella de mar
+<img width="922" alt="image" src="https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/b4b2c73f-4d3d-4d6d-bd95-bf0ada20f2dd">
+
+En la siguiente imagen se visualizan los compromisos y acciones de mejora producto de la retrospectiva realizada por el equipo
+<img width="899" alt="image" src="https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/f85bdb8e-8c0e-4115-92bc-abb1e36407b4">
+
+
 
