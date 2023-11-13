@@ -27,9 +27,17 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 ---
 ### Técnicas para buen manejo de recursos
 - Micro-optimizaciones (Lint de Android)
+ - Como se identifico
+ - Como se ajusto
 - Hilos/co-rutinas
+ - Como se identifico
+ - Como se ajusto
 - Reducción de memoria
+ - Como se identifico
+ - Como se ajusto
 - Perfilamiento de las historias de usuario
+ - Como se identifico
+ - Como se ajusto
 
 ---
 ### Apk instalación
