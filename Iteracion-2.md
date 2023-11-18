@@ -36,8 +36,37 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
   - Como se identifico
   - Como se ajusto
 - Perfilamiento de las historias de usuario
-  - Como se identifico
-  - Como se ajusto
+  - Perfilamiento sin optimizar
+
+| *Pico más alto memoria* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/a0ba58b8-7963-4c30-a669-6997c95a2a7f)| 
+
+| *Pico más alto CPU* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/10090752-c7a8-4edc-a414-81ec2e29ed93)| 
+
+| *Pico más alto energía* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/9788dc37-8429-488f-ae0c-596af95be4d5)| 
+
+  - Perfilamiento con micro optimizaciones
+
+| *Pico más alto memoria* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/73151854-d7dd-4e8d-abf0-fe82590d9ecb)| 
+
+| *Pico más alto CPU* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/08965628-78f2-4c30-8ea8-dbe77aa3d139)| 
+
+| *Pico más alto energía* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/463128ea-1b53-4f25-88d2-abe5ef9e2599)|
+  
+### Conclusiones
+Tras la implementación de corutinas y la introducción del cache de Glide, observamos mejoras notables en los tres aspectos evaluados. En primer lugar, tanto los picos máximos de CPU como de memoria se sitúan por debajo de los niveles registrados en las pruebas previas a la optimización. Además, destacamos que el pico máximo de consumo de energía no se atribuye a la red, a diferencia de la versión no optimizada. Estos resultados indican de manera efectiva que las modificaciones realizadas han tenido un impacto positivo en el rendimiento del sistema.
+
 
 ---
 ### Apk instalación
