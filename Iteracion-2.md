@@ -39,7 +39,7 @@ Al final se solucionaron todos las mejoras que recomendó el analizador como se 
 ![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/3b40cb3a-7b96-4573-9882-dfb270dc704c)
 
 ### Hilos/co-rutinas
-En relación con las corutinas, se han implementado en todas las solicitudes hacia la API con el objetivo de prevenir problemas de ANRs, como se puede ver en las imagenes
+En relación con las corutinas, se han implementado en todas las solicitudes hacia la API con el objetivo de prevenir problemas de ANRs, como se puede ver en las imágenes de ejemplo.
 
 | *java/com/example/myapplication/model/serviceAdapter/AlbumServiceAdapter.kt* |
 |:--:| 
