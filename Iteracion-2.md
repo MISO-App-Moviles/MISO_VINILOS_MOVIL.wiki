@@ -25,17 +25,40 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 - [Resultado pruebas manuales]()
 
 ---
-### Técnicas para buen manejo de recursos
-- Micro-optimizaciones (Lint de Android)
-  - Como se identifico
-  - Como se ajusto
-- Hilos/co-rutinas
-  - Como se identifico
-  - Como se ajusto
-- Reducción de memoria
-  - Como se identifico
-  - Como se ajusto
-- Perfilamiento de las historias de usuario
+## Técnicas para buen manejo de recursos
+### Micro-optimizaciones (Lint de Android)
+
+El analizador Lint de Android Studio detectó varios errores, los cuales fueron abordados mediante la implementación de mejoras sugeridas, eliminando archivos no utilizados y reduciendo el Path de la imagen de los tracks. Cabe mencionar que, por el momento, hemos optado por omitir la revisión de los errores asociados con el RecyclerView, considerando que su corrección podría tener implicaciones en el correcto funcionamiento del aplicativo.
+
+  ![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/19363a8f-fe9a-4ebe-a795-24dd6427bf7b)
+
+Al final se solucionaron todos las mejoras que recomendó el analizador como se puede apreciar en la imagen
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/f99129e1-a126-41b8-bcad-f0eeb11182a9)
+
+*Nota:* Para mayor claridad sobre el error que hemos omitido, este está vinculado a la actualización de datos en los adapters de los RecyclerViews.
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/3b40cb3a-7b96-4573-9882-dfb270dc704c)
+
+### Hilos/co-rutinas
+En relación con las corutinas, se han implementado en todas las solicitudes hacia la API con el objetivo de prevenir problemas de ANRs, como se puede ver en las imagenes
+
+| *java/com/example/myapplication/model/serviceAdapter/AlbumServiceAdapter.kt* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/a4bdcbfc-54c5-4fa5-9610-36b5772d056e)| 
+
+| *java/com/example/myapplication/model/repository/AlbumRepository.kt* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/86d6d51a-9aaa-463f-9ac6-30c6d59b03d9)| 
+
+| *java/com/example/myapplication/view/AlbumFragment.kt* |
+|:--:| 
+|![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/57a4d1ea-4dad-4876-adf6-9174576e0aed)| 
+
+### Reducción de memoria 
+Se implementó una mejora en el almacenamiento en caché mediante el uso de Glide en todas las llamadas e importaciones de imágenes.
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/08b0136b-f9bf-454f-9ac0-d2cf040ecc1e)
+
+  
+## Perfilamiento de las historias de usuario
 ### Perfilamiento sin optimizar
 
 | *Pico más alto memoria* |
