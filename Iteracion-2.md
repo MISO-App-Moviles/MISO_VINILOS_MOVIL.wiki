@@ -36,7 +36,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
   - Como se identifico
   - Como se ajusto
 - Perfilamiento de las historias de usuario
-  - Perfilamiento sin optimizar
+### Perfilamiento sin optimizar
 
 | *Pico más alto memoria* |
 |:--:| 
@@ -50,7 +50,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 |:--:| 
 |![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124009412/9788dc37-8429-488f-ae0c-596af95be4d5)| 
 
-  - Perfilamiento con micro optimizaciones
+### Perfilamiento con micro optimizaciones
 
 | *Pico más alto memoria* |
 |:--:| 
