@@ -22,7 +22,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 ---
 ### Estrategia de pruebas
 - [Estrategía de pruebas]()
-- [Resultado pruebas manuales]()
+- [Resultado pruebas y perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/af_martinezc1_uniandes_edu_co/ERKdGAqKKchCknbyTtyIA6IBF1JhDfyNcexp3FJVKgkG5Q?e=O8YQdM)
 
 ---
 ## Técnicas para buen manejo de recursos
