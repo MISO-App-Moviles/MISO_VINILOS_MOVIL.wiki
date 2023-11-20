@@ -93,7 +93,7 @@ Tras la implementación de corutinas y la introducción del cache de Glide, obse
 
 ---
 ### Apk instalación
-- [vynils.apk]()
+- [Vinilos.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/af_martinezc1_uniandes_edu_co/Eap4UrhoROFOlzV1WQIzeKsBbA0qMMzesKmNVKQSCguM_w?e=5oC3qg)
 
 ---
 ### Seguimiento y control
