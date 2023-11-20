@@ -12,8 +12,7 @@
 
 ### Vista de información 
 - Modelo de clases 
-![ClasesVinilos](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124003160/1d18b16a-04f1-4f0e-94c5-dccc38ec9e5a)
-
+![ClasesVinilos (1)](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/124003160/3a40e438-c793-4404-88f4-1521633d5b3d)
 
 ### Vista de despliegue 
 - Modelo de despliegue
