@@ -98,7 +98,7 @@ Tras la implementación de corutinas y la introducción del cache de Glide, obse
 ---
 ### Seguimiento y control
 > - [Bitacora 06/11/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EXGzssarfNZEovYaPFjXHTwBgwBTom4GVRhke9qtIiHunA?e=OJGjGA)
-> - Bitacora 13/11/2023
+> - [Bitacora 13/11/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EVDKd2mzGyhFh_Y4K0OW0rIB5dDYRKKgCVhpv2FJ1ZMBXg?e=Rwmzhk)
 
 
 ---
