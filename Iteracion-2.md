@@ -103,4 +103,11 @@ Tras la implementación de corutinas y la introducción del cache de Glide, obse
 
 ---
 ### Retrospectiva
+- Estrella de mar
+<img width="1063" alt="image" src="https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/62148eef-d570-4776-9763-d1abb4c1226b">
+
+- Compromisos y acciones de mejora
+<img width="1059" alt="image" src="https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/2f6bd9b0-c806-408c-b672-8a2e78d0a56f">
+
+
 
