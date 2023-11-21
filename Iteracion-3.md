@@ -2,7 +2,8 @@
 
 |Id|Nombre|Resumen|Puntos de historia|
 |---|---|---|-----|
-
+| [HU07](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU07) |Crear un álbum|Como coleccionista quiero agregar un álbum al listado|8| |
+| [HU08](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/issues?q=is%3Aissue+is%3Aopen+label%3AHU08) |Asociar tracks con un álbum|Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo|5| |
 
 ---
 ### Burdownchart
