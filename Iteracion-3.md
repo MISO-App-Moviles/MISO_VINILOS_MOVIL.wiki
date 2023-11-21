@@ -29,7 +29,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 ---
 ### Seguimiento y control
 > - [Bitacora 20/11/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EeFNaZpLxxJIkBseWhnriOgBXE4VFL8MzZiuAEG-GT23-g?e=JcA7da)
-> - [Bitacora 27/11/2023]()
+> - Bitacora 27/11/2023
 
 
 ---
