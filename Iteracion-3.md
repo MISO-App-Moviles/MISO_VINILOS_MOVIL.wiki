@@ -1,15 +1,37 @@
 ### Historias de usuario
-- Diseño arquitectonico
-- Estrategia de pruebas
-- Artefactos de pruebas
+
+|Id|Nombre|Resumen|Puntos de historia|
+|---|---|---|-----|
 
 
---- 
+---
+### Burdownchart
+
+En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_orozcob_uniandes_edu_co/ESD68AXyZ3ZDioUv7NUtdM4BZ9CjqhCeyqsPFrsyEEw5wQ?e=o4v1fU), podrá visualizar el burndown chart del proyecto, el cual refleja el cumplimiento de los objetivos establecidos. Ello dado lo siguiente:
+- En el primer incremento, nos propusimos abordar 6 puntos de historia que equivalen a dos historias de usuario. No obstante, hemos logrado completar 9 puntos de historia, representado en el cierre de 3 historias de usuario relacionadas con las funcionalidades de listar.
+- Durante el segundo incremento, nos planteamos alcanzar los 13 puntos de historia, pero hemos logrado concluir con 15 puntos de historia. Este logro marca la finalización de las historias de usuario asociadas tanto al listar como a los detalles.
+
+![image](https://github.com/MISO-App-Moviles/MISO_VINILOS_MOVIL/assets/54864717/64b52f01-19bd-4dfd-b6bc-f4117bc0937f)
+
+---
+### Diseño arquitectonico
+- [Arquitectura](ite-2-arquitectura)
+
+---
+### Estrategia de pruebas
+- [Estrategía de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/af_martinezc1_uniandes_edu_co/EV3dXzPonmxMngYT9F41XXsBzRMEIpbEr1pb9Muwogn3tg?e=gJhfSs)
+- [Resultado pruebas y perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/af_martinezc1_uniandes_edu_co/ERKdGAqKKchCknbyTtyIA6IBF1JhDfyNcexp3FJVKgkG5Q?e=O8YQdM)
+
+---
 ### Apk instalación
+- [Vinilos.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/af_martinezc1_uniandes_edu_co/Eap4UrhoROFOlzV1WQIzeKsBbA0qMMzesKmNVKQSCguM_w?e=5oC3qg)
 
 ---
 ### Seguimiento y control
-> Pegar evidencia de las reuniones (Video, acta o bitacora)
+> - [Bitacora 20/11/2023](https://uniandes-my.sharepoint.com/:b:/g/personal/f_orozcob_uniandes_edu_co/EeFNaZpLxxJIkBseWhnriOgBXE4VFL8MzZiuAEG-GT23-g?e=JcA7da)
+> - [Bitacora 27/11/2023]()
 
---- 
+
+---
 ### Retrospectiva
+
