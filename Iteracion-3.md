@@ -21,6 +21,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 ---
 ### Estrategia de pruebas y accesibilidad
 - [Estrategía de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/af_martinezc1_uniandes_edu_co/EV3dXzPonmxMngYT9F41XXsBzRMEIpbEr1pb9Muwogn3tg?e=gJhfSs)
+- [Resultado pruebas y perfilamiento](https://uniandes-my.sharepoint.com/:b:/g/personal/af_martinezc1_uniandes_edu_co/ERKdGAqKKchCknbyTtyIA6IBF1JhDfyNcexp3FJVKgkG5Q?e=O8YQdM)
 - [Resultado pruebas de accesibilidad](https://uniandes-my.sharepoint.com/:w:/g/personal/af_martinezc1_uniandes_edu_co/EYueq9hyvZ1FvLm-6HTRWZEBCF4fqTHQ-zlbFKr2Bm7UVg?e=iGG5KV)
 
 ---
