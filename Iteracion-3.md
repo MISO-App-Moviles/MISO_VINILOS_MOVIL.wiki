@@ -17,7 +17,7 @@ En el siguiente [enlace](https://uniandes-my.sharepoint.com/:x:/g/personal/f_oro
 
 ---
 ### Diseño arquitectonico
-- [Arquitectura](ite-2-arquitectura)
+- [Arquitectura](ite-3-arquitectura)
 
 ---
 ### Estrategia de pruebas y accesibilidad
